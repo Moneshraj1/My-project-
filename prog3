@@ -1,0 +1,14 @@
+li x5, 7
+li x6, 8
+li x7, 16
+
+add x8, x5, x6  # Compute sum (x8 = 7 + 8)
+
+bne x8, x7, else  # If x8 != x7, jump to else
+
+j done           # If x8 == x7, skip else and exit
+
+else:
+    mv x7, x8   # Store x8 in x7 if the values did not match
+
+done:
